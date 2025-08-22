@@ -7,6 +7,8 @@ let g:vimtex_quickfix_ignore_filters = [
             \ 'Overfull',
             \ 'XeLaTeX',
             \ 'lipsum',
+            \ 'everypage',
+            \ 'Package caption',
             \]
 
 let maplocalleader = ' '

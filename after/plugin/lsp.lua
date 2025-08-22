@@ -14,21 +14,21 @@ local cmp_action = require("lsp-zero").cmp_action()
 --
 -- Launch mason and ensure that specific launguage servers are installed
 require("mason").setup({})
-require("mason-lspconfig").setup({
-    ensure_installed = {
-        "clangd",
-        -- "cmake",
-        -- "pyright",
-        --  "jedi_language_server",
-        "yamlls",
-        -- "lemminx",
-        -- "taplo",
-        -- "rust_analyzer"
-    },
-    handlers = {
-        lsp_zero.default_setup,
-    }
-})
+--require("mason-lspconfig").setup({
+--    ensure_installed = {
+--        "clangd",
+--        -- "cmake",
+--        -- "pyright",
+--        --  "jedi_language_server",
+--        "yamlls",
+--        -- "lemminx",
+--        -- "taplo",
+--        -- "rust_analyzer"
+--    },
+--    handlers = {
+--        lsp_zero.default_setup,
+--    }
+--})
 
 lsp_zero.on_attach(
     function(client, bufnr)

@@ -9,4 +9,4 @@ vim.api.nvim_create_autocmd({"BufWritePre"}, {
 })
 
 -- Enable automatic start of markdown previewer
-vim.g.mkdp_auto_start = 1
+-- vim.g.mkdp_auto_start = 1
