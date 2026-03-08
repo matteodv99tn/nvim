@@ -1,6 +1,7 @@
 filetype plugin indent on
 let g:vimtex_view_method = 'zathura'
-let g:Tex_BibtexFlavor = 'biblatex'
+let g:Tex_BibtexFlavor = 'biber'
+let g:Tex_MultipleCompileFormats='pdf,dvi'
 
 let g:vimtex_quickfix_ignore_filters = [
             \ 'Underfull',
@@ -9,6 +10,8 @@ let g:vimtex_quickfix_ignore_filters = [
             \ 'lipsum',
             \ 'everypage',
             \ 'Package caption',
+            \ 'biblatex',
+            \ 'nullfont',
             \]
 
 let maplocalleader = ' '
